@@ -1,0 +1,151 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="M3E:z*BUr$fDYq%nONn-" x="-18" y="-9"></block><block type="pxt-on-start" id="3~KQ!V[lYF+m}Um]DJz#" x="0" y="0"></block><block type="device_button_event" id="MI[0b$9UvEO^RQK=do+w" x="270" y="67"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="y2wEaG/7*QymnI-%}u:8"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        # . . . .
+        `</field><next><block type="device_show_leds" id="3n.+kh]x:lxMX#,qyI{="><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        # . . . . 
+        # . . . .
+        `</field><next><block type="device_show_leds" id="=B*fAy@%Ngz?s%|FkNG?"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . .
+        `</field><next><block type="device_show_leds" id="@ER-!jPs0Zf[x!bZXuKd"><field name="LEDS">`
+        . . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . .
+        `</field><next><block type="device_show_leds" id=":@*e,3#f*iIpw/2EYyJ1"><field name="LEDS">`
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . .
+        `</field><next><block type="device_show_leds" id="%%|Nr+Fu_SBMM/-Wdg/K"><field name="LEDS">`
+        # # . . . 
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . .
+        `</field><next><block type="device_show_leds" id="{=0QIPw}1)L4G2VV05x;"><field name="LEDS">`
+        # # # . . 
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . .
+        `</field><next><block type="device_show_leds" id=".fyn#A9ApNVusk[:6L9O"><field name="LEDS">`
+        # # # # . 
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . .
+        `</field><next><block type="device_show_leds" id="qA4^zv*N[3X4-h)w8de1"><field name="LEDS">`
+        # # # # # 
+        # . . . . 
+        # . . . . 
+        # . . . . 
+        # . . . .
+        `</field><next><block type="device_show_leds" id="CB?dg$nG,3/7r7PyVspC"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . . . . 
+        # . . . . 
+        # . . . .
+        `</field><next><block type="device_show_leds" id="N8v$#Um3b8!UeaE!^[b7"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . . . # 
+        # . . . . 
+        # . . . .
+        `</field><next><block type="device_show_leds" id=",[_w-,}!Jm~$g]s)~w^X"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # . . . .
+        `</field><next><block type="device_show_leds" id="2SDuf=Az~A/#v$[MAoi3"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # . . . #
+        `</field><next><block type="device_show_leds" id="sXdyAhN,5Nb0Q-eeVcZv"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # . . # #
+        `</field><next><block type="device_show_leds" id="SZrayzDgSgq*@tloAX4|"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # . # # #
+        `</field><next><block type="device_show_leds" id="=)|4I-NNbQrNknD85Ty8"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="m%K?@$r8Zaz1~8HnZ-o{"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . . . # 
+        # # . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="Df6xT$HCJ06XP{CMF]T]"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # # . . # 
+        # # . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="MRM10`hQHzo@:V[P{Ns,"><field name="LEDS">`
+        # # # # # 
+        # # . . # 
+        # # . . # 
+        # # . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="zg:bYqNAHPBz1R2{fZbo"><field name="LEDS">`
+        # # # # # 
+        # # # . # 
+        # # . . # 
+        # # . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="7p$xnc,SiqqTI!}$@yxC"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # . . # 
+        # # . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="xO07xsFel269!F{6^lXT"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # . # # 
+        # # . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="MV?$mygieM=gpIpx]X=="><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # . # # 
+        # # . # # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="cVke;A]:hw{k%Ercee$+"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # . # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="ia4xEPg$^,ci|wnt)c$s"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="basic_show_icon" id="OZVHI;QOf@Y.Vmx4G;vN"><field name="i">IconNames.Angry</field><next><block type="basic_show_icon" id="?gWTfZ-v/.)r/:UZfwWv"><field name="i">IconNames.Heart</field><next><block type="basic_show_icon" id="2(HqE]dR#IX{gK1b^$+F"><field name="i">IconNames.Surprised</field><next><block type="basic_show_icon" id="50%jVsgAiHtYdl*;9jg5"><field name="i">IconNames.StickFigure</field><next><block type="basic_show_icon" id="+rx5%xQZrGE0*gER?W:_"><field name="i">IconNames.Happy</field><next><block type="device_clear_display" id="a1045X;9UMEiO,b.X`.D"><next><block type="device_pause" id="T?WlNN`=.mj^S$zdO87G"><value name="pause"><shadow type="timePicker" id="Qv?j#.ndoa!UbrJ}eFAV"><field name="ms">500</field></shadow></value><next><block type="basic_show_icon" id="O*)L.Y2fhJgSYNW2,@Vt"><field name="i">IconNames.Happy</field><next><block type="device_clear_display" id="Z:WY[S;CTSw1KOuRxz=5"><next><block type="device_pause" id="ba^RV_GuI/T1+W]2GkUu"><value name="pause"><shadow type="timePicker" id="aENZLY^?uLBIUf#2ICz$"><field name="ms">500</field></shadow></value><next><block type="basic_show_icon" id="ers^]Z/U_A~;%?KzTly5"><field name="i">IconNames.Happy</field><next><block type="device_pause" id=";_[FnujpW~|B*fx7H1^i"><value name="pause"><shadow type="timePicker" id="Or=fniUjFn#iaO.=dmGB"><field name="ms">500</field></shadow></value><next><block type="device_clear_display" id="n[BGb3x$2v[~arKBU-$B"><next><block type="device_pause" id="~bw{8RR3?`R-bWSmq2-n"><value name="pause"><shadow type="timePicker" id="dg@eJ0+/h(8Q@.p%|CIA"><field name="ms">500</field></shadow></value><next><block type="basic_show_icon" id="x1`KG;99WC_qWcL;|Ry;"><field name="i">IconNames.Happy</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
